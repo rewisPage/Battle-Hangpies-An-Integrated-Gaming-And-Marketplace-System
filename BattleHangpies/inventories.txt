@@ -1,0 +1,3 @@
+// uniqueId|ownerUsername|productId|customName|level
+75696d73-a9b9-45ed-a56e-fe2e16fa1ab0|player1|HP-001|Regular Hangpie|1
+c7204a58-a4ac-4cea-83b7-220c33be848b|player1|HP-002|Armored Hangpie|1
